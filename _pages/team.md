@@ -43,7 +43,7 @@ author_profile: true
 - Yi Huang 黄羿(2025): architecture and modeling
 - Zheqin Cao 曹哲钦(2025): chiplet architecture and modeling
 - Yujie Zhang 张郁洁(2025): Scheduling; testing automation
-- Changxin Wei 蔚常欣(2025): RAM Analysis and Testing
+- Changxin Yu 蔚常欣(2025): RAM Analysis and Testing
 - Minghao Dong 董明浩(2025): CPU security
 - Cong Ma 马聪(2025): RAM Analysis and Testing
 
