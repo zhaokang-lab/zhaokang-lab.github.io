@@ -145,3 +145,15 @@ Through these innovative methods and technologies, our EDA team is committed to 
 此外，我们也十分关注芯粒封装后的热管理问题，利用精确的热分析模型和快速求解方法，主动优化芯粒布局，确保高功率芯片运行时的热稳定性与可靠性。
 
 通过这些创新方法与技术，我们的EDA团队致力于打造更高性能、更低功耗且更具成本效益的芯粒设计方案，推动Chiplet技术的进一步发展以及在工业界的广泛应用
+
+# 5.AI Agent for EDA
+
+Electronic Design Automation (EDA) involves complex design tasks, specialized tools, and repeated iterations of implementation and verification. These activities often require extensive expert knowledge and manual effort. AI agents provide a promising approach to assisting engineers by understanding design requirements, planning tasks, interacting with EDA tools, and refining their actions based on feedback.
+
+Our research explores AI agents for circuit design and optimization, verification and debugging, and EDA workflow automation. We investigate RTL generation and refinement, test stimulus and coverage model generation, and consistency analysis across specifications and verification artifacts. We also study tool orchestration, feedback-driven reasoning, and experience reuse to support reliable execution of complex design flows, including simulation and optimization for advanced packaging. Our goal is to reduce repetitive engineering effort and improve design and verification efficiency while addressing functional correctness, implementation quality, and the reliability of automated workflows.
+
+<img align="center" src="../images/AI_Agent_EDA.jpg"/>
+
+电子设计自动化（EDA）涉及复杂的设计任务、专业工具以及反复的实现与验证过程，通常需要丰富的领域知识和大量人工投入。AI 智能体通过理解设计需求、规划任务、调用 EDA 工具，并根据反馈持续调整执行策略，为辅助工程师完成设计与验证任务提供了新的方法。
+
+我们的研究围绕智能体辅助电路设计与优化、验证与调试，以及 EDA 工具流程自动化展开，探索 RTL 生成与改进、测试激励与覆盖率模型生成，以及规格文档和验证资产之间的一致性分析。同时，我们研究工具协同、反馈驱动的推理与经验复用方法，支持复杂设计流程的可靠执行，并探索其在先进封装仿真与优化等场景中的应用。我们的目标是在关注功能正确性、设计实现质量与自动化流程可靠性的基础上，减少重复性工程工作，提高设计与验证效率。
