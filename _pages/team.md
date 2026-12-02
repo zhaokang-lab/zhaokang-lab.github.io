@@ -15,19 +15,20 @@ author_profile: true
 
 - Kanglin Tian 田康林(2024): Layout; floorplan, placement
 - Xinya Luan 栾昕亚(2024): Versal AIE, heterogeneous computing
-- Yijun Chen 陈奕俊(2024): Multi-FPGA (Cooperator: [Prof Wenjian Yu](https://numbda.cs.tsinghua.edu.cn/~yuwj/intro_c.htm), Tsinghua University)
-- Yu Zhang 张宇(2024): Multimedia (Cooperator: [Prof Yibo Fan](http://viplab.fudan.edu.cn/), Fudan University)
+- Yijun Chen 陈奕俊(2024): Multi-FPGA, routing and partitioning
+- Yu Zhang 张宇(2024): Multimedia application
 - Guande Dong 董冠德(2025): Logic synthesis
 - Yueyue Xi 席月月(2025): EMIR
-- Fangli Liu 刘芳丽(2025): chiplet architecture
+- Fangli Liu 刘芳丽(2025): architecture and simulation
+- Jiaqi Yan 闫家齐(2026): design space exploration
 
 ## Master Students 硕士研究生
 
-- Renjing Hou 侯人靖(2023): High-level synthesis
-- Zibo Hu 呼子博(2024): high-level synthesis
+- Renjing Hou 侯人靖(2023): HLS DSE
+- Zibo Hu 呼子博(2024): HLS Timing Analysis
 - Kai Shi 石开(2024): Versal AIE, heterogeneous computing
 - Xingyu Qin 秦星宇(2024): logic synthesis
-- Xiao Yang 杨骁(2024): logic synthesis
+- Xiao Yang 杨骁(2024): Modeling and Optimization
 - Zichao Ling 凌梓超(2024): architecture DSE
 - Debin Cao 曹德滨(2024): chiplet floorplan
 - Zhenghao Chen 陈正浩(2024): LLM for EDA
@@ -42,31 +43,47 @@ author_profile: true
 - Luming Wang 王璐明(2025): chiplet architecture
 - Yi Huang 黄羿(2025): architecture and modeling
 - Zheqin Cao 曹哲钦(2025): chiplet architecture and modeling
-- Yujie Zhang 张郁洁(2025): Scheduling; testing automation
+- Yujie Zhang 张郁洁(2025): Scheduling
 - Changxin Yu 蔚常欣(2025): RAM Analysis and Testing
 - Minghao Dong 董明浩(2025): CPU security
 - Cong Ma 马聪(2025): RAM Analysis and Testing
+- Yuyang Ye 叶宇洋(2026): AIE and compiler
+- Xiaotun Lu 逯晓暾(2026): LLM4RTL&Verification
+- Yuheng Huang 黄宇恒(2026): LLM for EDA
+- Chengshen Lin 林塍深(2026): synthesis and verification
+- Songtao Zhang 张松涛(2026): HLS DSE
+- Wensheng Zhao 赵文生(2026): LLM for RTL Generation and Verification
+- Yingying Li 李盈莹 (2026): 3D floorplan/placement
+- Qingyuan Dong 董清源(2026): EMIR
+- Zhiwen Wei 卫志文(2026): Agent for Chip design
+- Keyu Li 李柯宇(2026): AI-driven RAM testing
+- Jiaqi Luo 罗嘉祺(2026): AI Agent
+- Ziang Tu 涂子昂(2026): Verification
 
 ## Cooperative Students 联合培养
 
 - Feng Guo, Jiawei Liu, Hongtao Cheng (Prof Chuan Shi, Beijing University of Posts and Telecommunications) 郭枫、刘佳玮、程泓涛（北京邮电大学石川老师团队）
 - Kang Yang (Prof Zhaofeng He, Beijing University of Posts and Telecommunications) 杨康（北京邮电大学何召峰老师团队）
-- Yixin Xuan, Jiaqi Yan, Wenfeng Song (Future College of Beijing University of Posts and Telecommunications) 玄益昕、闫家齐、宋文峰（北京邮电大学未来学院）
 - Zixuan Li and Chen Yang (Department of AI, BUPT)  李梓轩，北邮人工智能学院
 
 
 ## Undergraduate 本科生(研零)
 
-- Jiaqi Yan 闫家齐(2026)
-- Yuyang Ye 叶宇洋(2026)
-- Xiaotun Lu 逯晓暾(2026)
-- Yuheng Huang 黄宇恒(2026)
-- Chengshen Lin 林塍深(2026)
-- Songtao Zhang 张松涛(2026)
-- Wensheng Zhao 赵文生(2026)
-- Yingying Li 李盈莹(2026)
-- Qingyuan Dong 董清源(2026)
-- Zhiwen Wei 卫志文（2026）
+- Zhiyang Yu 俞智扬(2027): Heterogeneous computing
+- Xikang Liu 刘希康(2027): LLM for HLS
+- Zhuoyuan Li 李卓远(2027): RTL Harness
+- Jieyong Deng 邓杰湧(2027): CGRA
+- Junhao Yuan 袁俊豪(2027): AI-driven simulation
+- Hongyang Guo 郭红阳(2027)
+- Yuhang Li 李宇航(2027): 3D placement
+- Yuxi Feng 冯禹锡(2027): Agent
+- Yunfei Xu 徐云飞(2027): AI Infra
+- Linchang Ji 冀林昌(2027)
+- Jinhang Guo 郭锦航(2027): RTL TB generation
+- Haixin Xu 徐海心(2027): Simulation
+- Zhengwei Hao 郝政委(2027): compiler for NPU/AIE
+- Tianhao Yang 杨添皓(2027)
+- Yu Qi 齐煜(2027)
 
 ## Alumni 已毕业学生(就业去向)
 
@@ -76,4 +93,5 @@ author_profile: true
 
 
 ## Team Photos 团队照片
+
 - 微信公众号：智能芯片与设计自动化实验室
